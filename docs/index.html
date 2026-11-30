@@ -6,7 +6,6 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Richard Conrardy">
 
 <title>TUB – Mathematik</title>
 <style>
@@ -49,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-86d8189e92580446d19234c84fde1046.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d31a0c91b01e363be7b7a36e602e2c70.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -87,7 +86,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
+      valueNames: ['listing-title','listing-subtitle','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
       
       searchColumns: ["listing-title","listing-author"],
     };
@@ -133,7 +132,7 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Zum Hauptinhalt springen</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Zum Hauptinhalt springen</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -153,10 +152,6 @@ window.Quarto = {
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./slides.html"> 
-<span class="menu-text">Präsentation</span></a>
-  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -169,7 +164,9 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -182,12 +179,6 @@ window.Quarto = {
 
 <div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">Autor:in</div>
-    <div class="quarto-title-meta-contents">
-             <p>Richard Conrardy </p>
-          </div>
-  </div>
     
   
     
@@ -198,12 +189,10 @@ window.Quarto = {
 </header>
 
 
-<section id="unterlagen" class="level2">
-<h2 class="anchored" data-anchor-id="unterlagen">Unterlagen</h2>
+<p>Dieses Produkt ist in einem Kontext des Lernens an der PHBern entstanden.</p>
 
 
 
-</section>
 
 <div class="quarto-listing quarto-listing-container-table" id="listing-listing">
 <table class="quarto-listing-table table">
@@ -215,6 +204,10 @@ Titel
 </th>
 
 <th>
+Untertitel
+</th>
+
+<th>
 Beschreibung
 </th>
 
@@ -222,22 +215,28 @@ Beschreibung
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-listing-file-modified-sort="1796041506942" data-listing-reading-time-sort="2" data-listing-word-count-sort="267" data-listing-title-sort="TUB – BfKA Mathematik" data-listing-filename-sort="slides.qmd">
-<td>
-<a href="./slides.html" class="title listing-title">TUB – BfKA Mathematik</a>
-</td>
-<td>
-<span class="listing-description">Reveal.js-Präsentation mit Stundenablauf</span>
-</td>
-
-</tr>
-
-<tr data-index="1" data-listing-title-sort="Basale mathematische Kompetenzen (A3)">
+<tr data-index="0" data-listing-title-sort="Basale mathematische Kompetenzen (A3)">
 <td>
 <a href="basale-mathematische-kompetenzen-a3.pdf" class="title listing-title">Basale mathematische Kompetenzen (A3)</a>
 </td>
 <td>
+<span class="listing-subtitle">&nbsp;</span>
+</td>
+<td>
 <span class="listing-description">Übersicht nach EDK (2024), Anhang 2, S. 117–119</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-listing-file-modified-sort="1796041506942" data-listing-reading-time-sort="2" data-listing-word-count-sort="267" data-listing-title-sort="TUB – BfKA Mathematik" data-listing-filename-sort="slides.qmd">
+<td>
+<a href="./slides.html" class="title listing-title">TUB – BfKA Mathematik</a>
+</td>
+<td>
+<span class="listing-subtitle">Basale fachliche Kompetenzen für allgemeine Studierfähigkeit</span>
+</td>
+<td>
+<span class="listing-description">Reveal.js-Präsentation mit Stundenablauf</span>
 </td>
 
 </tr>
@@ -319,7 +318,7 @@ Beschreibung
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/phbern-rconrardy\.github\.io\/tub-math\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

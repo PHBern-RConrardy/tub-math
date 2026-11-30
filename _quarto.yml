@@ -10,11 +10,10 @@ project:
 
 website:
   title: "TUB – Mathematik"
+  site-url: "https://phbern-rconrardy.github.io/tub-math/"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: slides.qmd
-        text: Präsentation
 
 lang: de-CH

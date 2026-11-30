@@ -1,8 +1,9 @@
 ---
 title: "TUB – Mathematik"
 format:
-  phbern-html:
-    toc: false
+  html:
+    theme: cosmo
+    toc: true
 listing:
   contents:
     - path: slides.qmd
@@ -12,10 +13,10 @@ listing:
       title: "Basale mathematische Kompetenzen (A3)"
       description: "Übersicht nach EDK (2024), Anhang 2, S. 117–119"
   type: table
-  fields: [title, description]
-  sort: false
+  fields: [title, subtitle, description]
+  sort: "title"
   sort-ui: false
   filter-ui: false
 ---
 
-## Unterlagen
+Dieses Produkt ist in einem Kontext des Lernens an der PHBern entstanden.
