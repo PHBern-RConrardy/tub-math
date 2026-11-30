@@ -1,17 +1,21 @@
 ---
 title: "TUB – Mathematik"
 format:
-  html:
-    theme: cosmo
+  phbern-html:
     toc: false
+listing:
+  contents:
+    - path: slides.qmd
+      title: "TUB – BfKA Mathematik"
+      description: "Reveal.js-Präsentation mit Stundenablauf"
+    - path: basale-mathematische-kompetenzen-a3.pdf
+      title: "Basale mathematische Kompetenzen (A3)"
+      description: "Übersicht nach EDK (2024), Anhang 2, S. 117–119"
+  type: table
+  fields: [title, description]
+  sort: false
+  sort-ui: false
+  filter-ui: false
 ---
 
-## Präsentation
-
-[Basale mathematische Kompetenzen – Präsentation](slides.qmd)
-
 ## Unterlagen
-
-[Basale mathematische Kompetenzen für allgemeine Studierfähigkeit (A3-PDF)](basale-mathematische-kompetenzen-a3.pdf)
-
-Die Übersicht fasst die Tabelle aus dem EDK-Rahmenlehrplan (2024, Anhang 2, S. 117–119) auf einem A3-Blatt zusammen.
