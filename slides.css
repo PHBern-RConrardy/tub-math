@@ -29,3 +29,10 @@
 .reveal .kompetenzen-pdf-link { text-align: right; font-size: 0.4em; margin-top: 0.2em; }
 
 .reveal img.forschungsillustration { display: block; margin-left: auto; margin-right: auto; }
+
+/* Nur dieser Kurs: untere Trennlinie der PHBern-Extension ausblenden. */
+.reveal .slides section:not(#title-slide):not(:has(h1))::before {
+  display: none !important;
+  content: none !important;
+  border: 0 !important;
+}

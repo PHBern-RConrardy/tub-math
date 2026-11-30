@@ -33,7 +33,7 @@ format:
 :::
 
 ::: {.column .mathematik-koenigin width="50%"}
-### Mathematik als Königin der Wissenschaft[^gauss]
+### Mathematik als Königin der Wissenschaft
 
 ![](resources_free/schule-von-athen.jpg){fig-alt="Raffaels Fresko Die Schule von Athen" height=300px}
 
@@ -47,7 +47,6 @@ Linkes Bild: https://commons.wikimedia.org/wiki/File:The_walls_of_Babylon_and_th
 Bildquellen: https://commons.wikimedia.org/wiki/File:0_Chambre_de_Raphaël_-_École_d'Athènes_-_Musées_du_Vatican.JPG und https://commons.wikimedia.org/wiki/File:Hilbert.jpg.
 :::
 
-[^gauss]: vgl. Carl Friedrich Gauss
 
 ## Umsetzung in Schulen {#umsetzung-schulen}
 
