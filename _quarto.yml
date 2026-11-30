@@ -1,0 +1,9 @@
+project:
+  type: website
+  resources:
+    - index.html
+
+website:
+  title: "TUB – Mathematik"
+
+lang: de-CH

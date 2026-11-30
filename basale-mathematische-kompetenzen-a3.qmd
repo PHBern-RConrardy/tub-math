@@ -1,0 +1,205 @@
+---
+lang: de-CH
+format: typst
+---
+
+```{=typst}
+#set document(title: "Basale mathematische Kompetenzen für allgemeine Studierfähigkeit")
+#set page(paper: "a3", margin: (x: 10mm, y: 9mm), numbering: none)
+#set text(font: "Arial", lang: "de", region: "CH", size: 9.3pt)
+#set par(justify: false, leading: 0.38em)
+
+#let theme-color = rgb("#7ca1b1")
+#let group-color = rgb("#bdd0d8")
+#let topic-color = rgb("#e5ecef")
+#let dimension-color = rgb("#eaae50")
+#let heading-color = rgb("#f5d6a8")
+#let description-color = rgb("#fbefdc")
+#let rule = (paint: rgb("#777777"), thickness: 0.45pt, dash: "dotted")
+
+#let competencies(..items) = list(
+  marker: […],
+  indent: 0pt,
+  body-indent: 2pt,
+  spacing: 0.29em,
+  tight: true,
+  ..items.pos(),
+)
+
+#let vertical-label(body) = rotate(-90deg, reflow: true, body)
+
+#let group(body, rows) = table.cell(
+  rowspan: rows,
+  fill: group-color,
+  align: center + top,
+  vertical-label(body),
+)
+
+#let topic(body) = table.cell(fill: topic-color, body)
+#let group-rule(y) = table.hline(y: y, start: 1, stroke: rule)
+
+#text(size: 16pt, weight: "bold")[Basale mathematische Kompetenzen für allgemeine Studierfähigkeit]
+#v(3mm)
+
+#table(
+  columns: (8mm, 8mm, 42mm, 1fr, 1.13fr, 0.91fr),
+  inset: (x: 2.1mm, y: 1.17mm),
+  align: left + top,
+  stroke: none,
+  table.header(
+    table.cell(colspan: 3, rowspan: 3)[],
+    table.cell(colspan: 3, fill: dimension-color)[
+      #text(size: 12pt, weight: "bold")[Könnensdimension]
+    ],
+    table.cell(fill: heading-color)[#text(size: 11pt, weight: "medium")[Verfahren]],
+    table.cell(fill: heading-color)[#text(size: 11pt, weight: "medium")[Darstellungen]],
+    table.cell(fill: heading-color)[#text(size: 11pt, weight: "medium")[Zusammenhänge]],
+    table.cell(fill: description-color)[Verschiedene Verfahren adaptiv einzusetzen kann heissen, die Schülerinnen und Schüler können …],
+    table.cell(fill: description-color)[Verschiedene Darstellungen adaptiv einzusetzen sowie zwischen verschiedenen Darstellungen zu wechseln kann heissen, die Schülerinnen und Schüler können …],
+    table.cell(fill: description-color)[Zusammenhänge zwischen verschiedenen mathematischen Begriffen und Sätzen herzustellen kann heissen, die Schülerinnen und Schüler können …],
+  ),
+
+  table.cell(rowspan: 14, fill: theme-color, align: center + top)[
+    #vertical-label[*Themendimension*]
+  ],
+
+  group-rule(3),
+  group([Arithmetik], 1),
+  topic[Rechnen mit Zahlen (auch ohne Taschenrechner): Grosses Einmaleins, Bruchrechnen (insbes. mit Doppelbrüchen) sowie Rechnen mit Potenzen, Wurzeln, Logarithmen und Fakultäten],
+  competencies(
+    [den Wert eines gegebenen arithmetischen Terms effizient («adaptiv») berechnen],
+    [eine Zahl effizient («adaptiv») in eine anders geschriebene Zahl umrechnen (z.B. Bruch – Dezimalzahl – Prozentzahl oder Wurzel – Potenz)],
+  ),
+  [],
+  competencies(
+    [die Zusammenhänge zwischen Operation und Umkehroperation aufzeigen (insbes. zwischen Potenzieren und Radizieren resp. Logarithmieren)],
+    [die Potenzgesetze für natürliche Exponenten herleiten],
+  ),
+
+  group-rule(4),
+  group([Algebra], 4),
+  topic[Terme: zusammengesetzt mit Hilfe von Grundoperationen, insbes. Bruchterme, sowie Potenzen, Wurzeln, Logarithmen, Fakultäten und Summenzeichen],
+  competencies([einen gegebenen Term effizient («adaptiv») umformen (z.B. faktorisieren) und vereinfachen]),
+  competencies(
+    [einen gegebenen Term sprachlich interpretieren],
+    [einen gegebenen Term geometrisch interpretieren],
+    [den Term zu einem sprachlich dargestellten Sachverhalt aufstellen],
+  ),
+  [],
+
+  topic[Direkte und indirekte Proportionalität],
+  competencies([eine gegebene direkte resp. indirekte Proportionalität effizient («adaptiv») lösen]),
+  competencies(
+    [die Gleichung zu einer sprachlich dargestellten direkten resp. indirekten Proportionalität aufstellen],
+    [bei einem gegebenen funktionalen Zusammenhang den Typ der Proportionalität (direkt, indirekt oder keine) erkennen und benennen],
+  ),
+  competencies([die Zusammenhänge zwischen verschiedenen Kriterien für direkte resp. indirekte Proportionalität aufzeigen]),
+
+  topic[Gleichungen: lineare und quadratische Gleichungen sowie einfache Potenz-, Wurzel-, Exponential- und trigonometrische Gleichungen],
+  competencies([eine gegebene Gleichung effizient («adaptiv») lösen (z.B. bei linearen Gleichungen: über Ausklammern; bei quadratischen Gleichungen: über Radizieren, Anwendung des Satzes vom Nullprodukt etc.; bei Exponentialgleichungen: über Exponentenvergleich)]),
+  competencies(
+    [die Gleichung zu einem sprachlich dargestellten Sachverhalt aufstellen],
+    [eine gegebene Gleichung inkl. Lösung(en) im Koordinatensystem interpretieren (insbesondere lineare Gleichungen als Geraden, quadratische Gleichungen als Parabeln)],
+    [bei einer gegebenen Gleichung den Typ der Gleichung benennen],
+  ),
+  [],
+
+  topic[Lineare Gleichungssysteme: zwei Gleichungen mit zwei Unbekannten],
+  competencies([ein gegebenes lineares 2x2-Gleichungssystem effizient («adaptiv») lösen (z.B. nicht nur mit dem Einsetzungsverfahren)]),
+  competencies(
+    [das lineare 2x2-Gleichungssystem zu einem sprachlich dargestellten Sachverhalt aufstellen],
+    [ein lineares 2x2-Gleichungssystem inkl. Lösung(en) im Koordinatensystem interpretieren],
+  ),
+  [],
+
+  group-rule(8),
+  group([Geometrie], 3),
+  topic[Planimetrie und Stereometrie: Flächeninhalt des Rechtecks, Dreiecks und Kreises, Ähnlichkeit, Satz des Pythagoras, Körperberechnungen],
+  competencies([Formeln zur Berechnung gesuchter geometrischer Grössen effizient («adaptiv») nutzen (z.B. die Fläche eines Viertel-Kreises nicht mit der Formel für den Kreissektor berechnen)]),
+  competencies(
+    [die Gleichung zu einem geometrisch dargestellten Sachverhalt aufstellen],
+    [die Gleichung zu einem sprachlich dargestellten, geometrischen Sachverhalt aufstellen],
+    [einen sprachlich dargestellten geometrischen Sachverhalt in einer zwei- resp. dreidimensionalen Planskizze interpretieren],
+  ),
+  competencies([die Flächeninhaltsformel für Dreiecke herleiten]),
+
+  topic[Trigonometrie im rechtwinkligen und im schiefwinkligen Dreieck],
+  competencies(
+    [die gesuchte Grösse einer gegebenen geometrischen Figur effizient («adaptiv») berechnen (z.B. Rechtwinkligkeit ausnutzen)],
+    [die gesuchte Grösse einer gegebenen algebraischen Formel effizient («adaptiv») berechnen],
+  ),
+  competencies(
+    [die trigonometrische Gleichung zu einem geometrisch dargestellten Sachverhalt aufstellen],
+    [die trigonometrische Gleichung zu einem sprachlich dargestellten Sachverhalt aufstellen],
+    [einen sprachlich dargestellten trigonometrischen Sachverhalt in einer zwei- resp. dreidimensionalen Planskizze interpretieren],
+  ),
+  competencies(
+    [die Zusammenhänge zwischen den Definitionen der Winkelfunktionen im rechtwinkligen Dreieck und im Einheitskreis aufzeigen],
+    [die Zusammenhänge zwischen dem Satz des Pythagoras und dem Cosinussatz aufzeigen],
+  ),
+
+  topic[Vektorgeometrie: Vektoren, Vektoroperationen (Vektoraddition, Vektorsubtraktion, Multiplikation mit einem Skalar)],
+  competencies([Vektoren zeichnerisch resp. rechnerisch effizient («adaptiv») addieren, subtrahieren und skalar multiplizieren]),
+  competencies(
+    [verschiedene Darstellungen von Vektoren effizient («adaptiv») einsetzen],
+    [einen mittels Komponenten gegebenen Vektor in ein Koordinatensystem eintragen],
+    [die Komponenten eines in ein zweidimensionales Koordinatensystem eingetragenen Vektors ablesen],
+  ),
+  [],
+
+  group-rule(11),
+  group([Analysis], 5),
+  topic[Grundfunktionen: Polynome, Potenz-, Exponential-, Logarithmusfunktionen, trigonometrische Funktionen],
+  competencies([die Stützpunkte des Graphen einer gegebenen Grundfunktion effizient («adaptiv») bestimmen]),
+  competencies(
+    [verschiedene Darstellungen von Grundfunktionen effizient («adaptiv») einsetzen],
+    [die Funktionsgleichung zu einem sprachlich dargestellten Sachverhalt aufstellen],
+    [den Funktionsgraphen zur Gleichung einer gegebenen Grundfunktion skizzieren],
+    [bei einer gegebenen Grundfunktion den Typ der Funktion benennen],
+  ),
+  competencies([die Zusammenhänge zwischen einer Grundfunktion und ihrer Umkehrfunktion aufzeigen (insbes. bei der Exponential- und Logarithmusfunktion)]),
+
+  topic[Differenzialrechnung: Differenzenquotient und Ableitung, Ableitungsregeln (Summen-, Faktor-, Produkt-, Quotienten- und Kettenregel)],
+  competencies(
+    [den Wert eines gegebenen Differenzenquotienten effizient («adaptiv») berechnen],
+    [die Ableitung einer gegebenen Funktion effizient («adaptiv») berechnen],
+  ),
+  competencies(
+    [verschiedene Darstellungen von Ableitungen effizient («adaptiv») einsetzen],
+    [einen algebraisch dargestellten Differenzenquotienten resp. Ableitung graphisch als Sekanten- resp. Tangentensteigung interpretieren],
+    [den Differenzen-Quotienten zu einer graphisch dargestellten Sekanten-Steigung resp. die Ableitung zu einer graphisch dargestellten Tangenten-Steigung aufstellen],
+  ),
+  competencies([die Zusammenhänge zwischen einer lokalen Änderungsrate, einer Tangentensteigung und einer lokalen linearen Approximation aufzeigen]),
+
+  topic[Kurvendiskussion],
+  competencies([die Extremal- und Wendepunkte einer gegebenen Funktion effizient («adaptiv») berechnen (z.B. bei Polynomfunktionen: über die Vielfachheiten der Nullstellen)]),
+  competencies(
+    [graphische Spezifika von Funktionsgraphen (insbes. Extremal- und Wendepunkte) algebraisch interpretieren],
+    [algebraische Spezifika von Funktionsgleichungen (insbes. die Nullstellen der ersten und zweiten Ableitung) graphisch interpretieren],
+  ),
+  [],
+
+  topic[Extremalwert-Aufgaben],
+  competencies([den Extremalwert einer gegebenen Extremwert-Aufgabe effizient («adaptiv») berechnen]),
+  competencies([die Gleichungen (Haupt- und Nebenbedingung) zu einer sprachlich dargestellten Extremwertaufgabe aufstellen]),
+  [],
+
+  topic[Integralrechnung: einfache Integrationsregeln (Summen-, Faktorregel)],
+  competencies([das Integral einer gegebenen Funktion effizient («adaptiv») bestimmen]),
+  [],
+  competencies([die Zusammenhänge zwischen den Integral- und Differentialrechnung aufzeigen]),
+
+  group-rule(16),
+  group([Statistik], 1),
+  topic[Statistische Datensätze],
+  competencies([den arithmetischen Mittelwert und den Median eines Datensatzes effizient («adaptiv») berechnen]),
+  competencies(
+    [einen gegebenen Datensatz graphisch interpretieren],
+    [einen graphisch dargestellten Datensatz sprachlich interpretieren],
+  ),
+  [],
+)
+
+#v(2mm)
+#text(size: 8pt)[Quelle: EDK (2024), _Rahmenlehrplan Gymnasiale Maturitätsschulen_, Anhang 2, S. 117–119.]
+```
