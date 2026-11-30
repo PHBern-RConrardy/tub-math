@@ -1,0 +1,104 @@
+---
+title: "TUB - BfKA Mathematik"
+subtitle: "Basale fachliche Kompetenzen für allgemeine Studierfähigkeit"
+author: "Richard Conrardy"
+lang: de-CH
+institut: "Sekundarstufe II"
+bibliography:
+  - _extensions/PHBern-RConrardy/phbern/library.bib
+  - library.bib
+nocite: |
+  @simpson-babylon, @grandmont-athen, @hilbert-portraet
+format:
+  phbern-revealjs:
+    embed-resources: true
+    css: slides.css
+    include-after-body: zeitpfeil.html
+---
+## Vorschläge
+
+* [Mathematik als Hilfswissenschaft](#/mathematik-perspektiven)
+* [Umsetzung in Schulen](#/umsetzung-schulen)
+* [Einbindung in andere Fächer](#/andere-faecher)
+* [Könnensdimensionen](#/koennensdimensionen)
+* [Auswahl an Kompetenzen](#/kompetenzen)
+
+## {#mathematik-perspektiven .mathematik-perspektiven}
+
+:::: {.columns}
+::: {.column width="50%"}
+### Mathematik als Hilfswissenschaft
+
+![](resources_free/babylon.png){fig-alt="Darstellung der Mauern Babylons und des Tempels von Bel" height=500px}
+:::
+
+::: {.column .mathematik-koenigin width="50%"}
+### Mathematik als Königin der Wissenschaft[^gauss]
+
+![](resources_free/schule-von-athen.jpg){fig-alt="Raffaels Fresko Die Schule von Athen" height=300px}
+
+![](resources_free/hilbert.jpg){fig-alt="David Hilbert" height=250px}
+:::
+::::
+
+::: {.notes}
+Linkes Bild: https://commons.wikimedia.org/wiki/File:The_walls_of_Babylon_and_the_temple_of_Bel.png.
+
+Bildquellen: https://commons.wikimedia.org/wiki/File:0_Chambre_de_Raphaël_-_École_d'Athènes_-_Musées_du_Vatican.JPG und https://commons.wikimedia.org/wiki/File:Hilbert.jpg.
+:::
+
+[^gauss]: vgl. Carl Friedrich Gauss
+
+## Umsetzung in Schulen {#umsetzung-schulen}
+
+![](soco-st/492784_school.svg){fig-alt="Schulgebäude"}
+
+## Einbindung in andere Fächer {#andere-faecher}
+
+![](soco-st/493141_a-woman-doing-research-and-experiments.svg){fig-alt="Forscherin mit Laborgeräten" height=430px .forschungsillustration}
+
+## Könnensdimensionen {#koennensdimensionen}
+
+```{=html}
+<table class="koennensdimensionen-tabelle" aria-label="Könnensdimensionen gemäss A3-Übersicht">
+<colgroup><col style="width:32.9%"><col style="width:37.2%"><col style="width:29.9%"></colgroup>
+<thead>
+<tr><th colspan="3" class="dimension">Könnensdimension</th></tr>
+<tr><th>Verfahren</th><th>Darstellungen</th><th>Zusammenhänge</th></tr>
+</thead>
+<tbody><tr>
+<td>Verschiedene Verfahren adaptiv einzusetzen kann heissen, die Schülerinnen und Schüler können …</td>
+<td>Verschiedene Darstellungen adaptiv einzusetzen sowie zwischen verschiedenen Darstellungen zu wechseln kann heissen, die Schülerinnen und Schüler können …</td>
+<td>Zusammenhänge zwischen verschiedenen mathematischen Begriffen und Sätzen herzustellen kann heissen, die Schülerinnen und Schüler können …</td>
+</tr></tbody>
+</table>
+```
+
+
+## Auswahl an Kompetenzen {#kompetenzen}
+
+```{=html}
+<iframe data-external="1" class="kompetenzen-pdf" src="basale-mathematische-kompetenzen-a3.pdf#view=FitH" title="Basale mathematische Kompetenzen – A3-Übersicht" loading="lazy"></iframe>
+<div class="kompetenzen-pdf-link"><a href="basale-mathematische-kompetenzen-a3.pdf" target="_blank" rel="noopener">A3-Blatt separat öffnen</a></div>
+```
+
+## KI und Mathematikkompetenzen
+
+![](soco-st/492742_robotai.svg){fig-alt="Roboter" height=430px .forschungsillustration}
+
+
+## Stundenablauf {.stundenablauf}
+
+| Zeit | Titel | Raum |
+|:---|:---|:---|
+| 17:00–17:45 | Pitches im Plenum | Fab6, 002 |
+| 17:50–18:00 | Gemeinsamer Start: Spezifika der BfKA, Ausblick und Vorstellungsrunde | Fab8, B301 |
+| 18:00–18:45 | Input und Austauschrunde: BfKA Mathematik | Fab8, B302 |
+| 18:45–19:00 | Präsentationen der M- und D-Ergebnisse | Fab8, B301 |
+| 19:00–19:15 | Pause | – |
+| 19:15–19:45 | Präsentationen der Ergebnisse im Plenum durch Teilnehmer:innen | Fab6, 002 |
+| Ab 19:45 | Apero | – |
+
+::: {.notes}
+Quelle: WB-TUB-Ablauf.odt. Mit COR gekennzeichnete Einträge sowie das anschliessende gemeinsame Programm. Räume ohne Angabe im Ablauf sind mit einem Gedankenstrich markiert. Die Unterpunkte des gemeinsamen Starts sind im Zeitfenster 17:50–18:00 zusammengefasst; die Mathematik-Fachgruppe trifft sich anschliessend in Fab8, B302.
+:::

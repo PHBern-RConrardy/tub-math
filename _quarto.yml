@@ -1,9 +1,13 @@
 project:
   type: website
-  resources:
-    - index.html
 
 website:
   title: "TUB – Mathematik"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: slides.qmd
+        text: Präsentation
 
 lang: de-CH

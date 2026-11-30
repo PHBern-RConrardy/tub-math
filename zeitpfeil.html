@@ -1,0 +1,63 @@
+<style>
+#kurs-zeitpfeil { position:fixed; bottom:8px; left:8%; width:84%; z-index:40; pointer-events:none; font-family:Arial,sans-serif; color:#555; }
+#kurs-zeitpfeil svg { display:block; width:100%; height:auto; max-height:76px; overflow:visible; }
+#kurs-zeitpfeil text { fill:#606060; font-size:12px; }
+#kurs-zeitpfeil .raum { fill:#808080; font-size:11px; }
+#kurs-zeitpfeil .jetzt { fill:#ad0101; }
+body:has(#title-slide.present) #kurs-zeitpfeil { display:none; }
+@media print { #kurs-zeitpfeil { display:none; } }
+</style>
+<script>
+(() => {
+  const ns = 'http://www.w3.org/2000/svg';
+  const root = document.createElement('div');
+  root.id = 'kurs-zeitpfeil';
+  root.setAttribute('role', 'img');
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 1440 82');
+  root.append(svg);
+  const draw = (tag, attrs, label) => {
+    const el = document.createElementNS(ns, tag);
+    Object.entries(attrs).forEach(([k,v]) => el.setAttribute(k,v));
+    if (label) el.textContent = label;
+    svg.append(el); return el;
+  };
+  const start = 17*60, end = 20*60;
+  const x = minutes => 20 + (minutes-start)/(end-start)*1390;
+  const blocks = [
+    [1020,1065,'Pitches','Fab6 · 002'],
+    [1070,1080,'Start','Fab8 · B301'],
+    [1080,1125,'Fachgruppe M','Fab8 · B302'],
+    [1125,1140,'M / D','Fab8 · B301'],
+    [1140,1155,'Pause',''],
+    [1155,1185,'Plenum','Fab6 · 002'],
+    [1185,1200,'Apero','Raum offen']
+  ];
+  draw('line',{x1:20,y1:35,x2:1420,y2:35,stroke:'#b5b5b5','stroke-width':1});
+  draw('path',{d:'M1415 31 L1422 35 L1415 39',fill:'none',stroke:'#b5b5b5'});
+  blocks.forEach(([a,b,label,room],i) => {
+    draw('rect',{x:x(a),y:32,width:x(b)-x(a),height:6,fill:i%2?'#d3d3d3':'#b9cbd4',opacity:0.65});
+    const mid = (x(a)+x(b))/2;
+    draw('text',{x:mid,y:57,'text-anchor':'middle'},label);
+    if(room) draw('text',{x:mid,y:73,'text-anchor':'middle',class:'raum'},room);
+  });
+  [1020,1065,1070,1080,1125,1140,1155,1185].forEach(m => {
+    draw('line',{x1:x(m),x2:x(m),y1:29,y2:41,stroke:'#aaa','stroke-width':0.8});
+    const label = String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+    // The five-minute change of room gets its own label row.
+    draw('text',{x:x(m),y:m===1065?9:23,'text-anchor':'middle'},label);
+  });
+  const marker = draw('circle',{cy:35,r:4,class:'jetzt'});
+  const formatter = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Zurich',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
+  const update = () => {
+    const parts = Object.fromEntries(formatter.formatToParts(new Date()).map(p=>[p.type,p.value]));
+    const now = Number(parts.hour)*60+Number(parts.minute)+Number(parts.second)/60;
+    marker.setAttribute('cx',x(Math.max(start,Math.min(end,now))));
+    marker.style.display = now>=start && now<=end ? '' : 'none';
+    root.setAttribute('aria-label',`Stundenablauf 17:00 bis Apero ab 19:45. Aktuelle Uhrzeit Schweiz: ${parts.hour}:${parts.minute}.`);
+    marker.innerHTML = `<title>Jetzt: ${parts.hour}:${parts.minute}</title>`;
+  };
+  document.body.append(root);
+  update(); setInterval(update,1000);
+})();
+</script>

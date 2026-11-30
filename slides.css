@@ -1,0 +1,31 @@
+.reveal .mathematik-perspektiven h3 { font-size: 0.78em; min-height: 2.5em; margin-bottom: 0.35em; }
+.reveal .mathematik-perspektiven .columns { gap: 2rem; }
+.reveal .mathematik-perspektiven .column { font-size: 0.76em; }
+.reveal .mathematik-perspektiven figure { margin: 0.3em 0; }
+.reveal .mathematik-perspektiven img { object-fit: contain; max-width: 100%; margin: 0; }
+.reveal .mathematik-perspektiven figcaption { font-size: 0.55em; margin-top: 0.1em; }
+.reveal .mathematik-perspektiven .perspektiven-quelle { font-size: 0.55em; margin-top: 0.6em; }
+
+.reveal .mathematik-perspektiven .mathematik-koenigin { text-align: center; }
+.reveal .mathematik-perspektiven .mathematik-koenigin img { display: block; margin-inline: auto; }
+
+.reveal table.koennensdimensionen-tabelle {
+  width: 100%; margin: 1em 0 0; border-collapse: collapse; table-layout: fixed;
+  font-family: Arial, sans-serif; font-size: 0.8em; line-height: 1.35;
+  color: #000;
+}
+.reveal table.koennensdimensionen-tabelle th,
+.reveal table.koennensdimensionen-tabelle td {
+  border: none; padding: 0.65em 0.7em; text-align: left; vertical-align: top;
+}
+.reveal table.koennensdimensionen-tabelle th { background: #f5d6a8; font-weight: 500; }
+.reveal table.koennensdimensionen-tabelle th.dimension { background: #eaae50; font-weight: 700; font-size: 1.09em; }
+.reveal table.koennensdimensionen-tabelle td { background: #fbefdc; }
+
+.reveal .stundenablauf table { width: 100%; font-size: 0.65em; }
+.reveal .stundenablauf th:first-child, .reveal .stundenablauf td:first-child { white-space: nowrap; }
+
+.reveal .kompetenzen-pdf { width: 100%; height: 580px; border: 1px solid #ddd; background: #fff; }
+.reveal .kompetenzen-pdf-link { text-align: right; font-size: 0.4em; margin-top: 0.2em; }
+
+.reveal img.forschungsillustration { display: block; margin-left: auto; margin-right: auto; }

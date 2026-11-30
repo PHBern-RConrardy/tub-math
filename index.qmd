@@ -1,0 +1,17 @@
+---
+title: "TUB – Mathematik"
+format:
+  html:
+    theme: cosmo
+    toc: false
+---
+
+## Präsentation
+
+[Basale mathematische Kompetenzen – Präsentation](slides.qmd)
+
+## Unterlagen
+
+[Basale mathematische Kompetenzen für allgemeine Studierfähigkeit (A3-PDF)](basale-mathematische-kompetenzen-a3.pdf)
+
+Die Übersicht fasst die Tabelle aus dem EDK-Rahmenlehrplan (2024, Anhang 2, S. 117–119) auf einem A3-Blatt zusammen.
