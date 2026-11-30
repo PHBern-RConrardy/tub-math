@@ -1,5 +1,12 @@
 project:
   type: website
+  output-dir: docs
+  render:
+    - basale-mathematische-kompetenzen-a3.qmd
+    - slides.qmd
+    - index.qmd
+  resources:
+    - .nojekyll
 
 website:
   title: "TUB – Mathematik"
